@@ -1,0 +1,146 @@
+{
+  "game_name": "Rebuilt",
+  "game_year": "2026",
+  "bingo_items": [
+    {
+      "name": "Dean K on random STEM tangent",
+      "long_description": "Dean Kamen goes on some random STEM tangent."
+    },
+    {
+      "name": "Dean K 'excited to see' something",
+      "long_description": "Dean Kamen is 'excited to see' something happen this year."
+    },
+    {
+      "name": "Dean K hits a table with his hand",
+      "long_description": "Dean Kamen repeatedly hits a table with his hand."
+    },
+    {
+      "name": "Dozer appears in game animation",
+      "long_description": "Dozer is included in this year's game animation."
+    },
+    {
+      "name": "FIRST is an opportunity for everyone",
+      "long_description": "It's emphasized that FIRST is an opportunity for everyone."
+    },
+    {
+      "name": "Animation uses illegal robot(s)",
+      "long_description": "Game Animation shows illegal robots."
+    },
+    {
+      "name": "Game code is leaked early",
+      "long_description": "Game code leaked early."
+    },
+    {
+      "name": "Game has crowd interaction",
+      "long_description": "Game has built-in crowd interaction."
+    },
+    {
+      "name": "Game has no endgame",
+      "long_description": "Game has no notable endgame."
+    },
+    {
+      "name": "Game not connected to theme",
+      "long_description": "Game seemingly has no connection to archaeology."
+    },
+    {
+      "name": "Game is great for swerve drive",
+      "long_description": "Game is great for swerve."
+    },
+    {
+      "name": "A ball is a game piece",
+      "long_description": "Game is played with balls."
+    },
+    {
+      "name": "Game piece called an 'artifact'",
+      "long_description": "A game piece is called an 'artifact'."
+    },
+    {
+      "name": "Animation features dozer abuse",
+      "long_description": "Game reveal video features dozer abuse."
+    },
+    {
+      "name": "Graphics seem unrelated to theme",
+      "long_description": "Graphics appear to be unrelated to the theme of the game."
+    },
+    {
+      "name": "Ad for HASS is shown",
+      "long_description": "An specific advertisement for HAAS is shown."
+    },
+    {
+      "name": "Ad for Qualcomm is shown",
+      "long_description": "A specific advertisement for Qualcomm is shown."
+    },
+    {
+      "name": "Hardest fun you can have",
+      "long_description": "Someone says it's the 'hardest fun you can have'."
+    },
+    {
+      "name": "It's a terrain game",
+      "long_description": "The game has notable physical obstacles and/or other terrain features."
+    },
+    {
+      "name": "Field includes a desert",
+      "long_description": "The game (or a portion of it) takes place in a desert"
+    },
+    {
+      "name": "Pick and place game",
+      "long_description": "Robots must pick up elements and place them in specific locations."
+    },
+    {
+      "name": "PVC Pipe is a game piece",
+      "long_description": "PVC pipe is used for a game piece."
+    },
+    {
+      "name": "Sponsor ad shown at unexpected time",
+      "long_description": "A sponsor add is shown at an unexpacted time"
+    },
+    {
+      "name": "Robots building children",
+      "long_description": "Someone says that robots are building children."
+    },
+    {
+      "name": "It's a shooting game",
+      "long_description": "The game requires shooting pieces into a target."
+    },
+    {
+      "name": "Shoutouts to both FLL & FTC",
+      "long_description": "A shoutout is given to both FLL and FTC."
+    },
+    {
+      "name": "Some pun on 'Rebuilt'",
+      "long_description": "Some random pun is made using 'Rebuilt'."
+    },
+    {
+      "name": "An ad for Space Force",
+      "long_description": "An advertisement for Space Force is shown."
+    },
+    {
+      "name": "Spotlight on a FIRST employee",
+      "long_description": "A FIRST employee is spotlighted or interviewed."
+    },
+    {
+      "name": "Interview of a team member",
+      "long_description": "A member of an FRC team is interviewed."
+    },
+    {
+      "name": "Technical difficulties occur",
+      "long_description": "Technical difficulties happen during the stream."
+    },
+    {
+      "name": "A water game is teased",
+      "long_description": "Someone hints at a water game for this year."
+    },
+    {
+      "name": "'We are so excited!'",
+      "long_description": "Someone says 'We are so excited!'"
+    },
+    {
+      "name": "will.i.am shows up",
+      "long_description": "will.i.am shows up during the stream."
+    },
+    {
+      "name": "A tribute to Woodie Flowers",
+      "long_description": "There is a tribute to Woodie flowers during the stream."
+    }
+  ]
+}

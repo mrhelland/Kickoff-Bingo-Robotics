@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Bingo Grid</title>
+    <link href="bingo.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="bingo-section">
+            <div class="game-header">
+                <div class="year-container">
+                    <label for="yearSelect">Year:</label>
+                    <select id="yearSelect">
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>
+                        <option value="2028">2028</option>
+                    </select>
+                </div>
+                <div class="game-name-container">
+                    <div class="game-name-label">Game:</div>
+                    <div id="gameName" class="game-name"></div>    
+                </div>
+            
+            </div>
+            <div class="bingo-header">
+                <div class="header-letter">B</div>
+                <div class="header-letter">I</div>
+                <div class="header-letter">N</div>
+                <div class="header-letter">G</div>
+                <div class="header-letter">O</div>
+            </div>
+            <div class="bingo-grid" id="bingoGrid"></div>
+        </div>
+
+        <div class="info-section">
+            <div class="description-panel" id="descriptionPanel">
+                <h3>Select a Cell</h3>
+                <p>Click on any cell in the bingo grid to view its description here.</p>
+            </div>
+            <div class="button-group">
+                <button class="reset-btn" id="resetBtn">New Card</button>
+                <button class="instructions-btn" id="instructionsBtn">Instructions</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Templates -->
+    <template id="cellTemplate">
+        <div class="bingo-cell" data-index="">
+            <span class="cell-text"></span>
+        </div>
+    </template>
+
+    <template id="descriptionTemplate">
+        <h3 class="description-title"></h3>
+        <p class="description-text"></p>
+    </template>
+
+    <template id="defaultDescriptionTemplate">
+        <h3>Select a Cell</h3>
+        <p>Click on any cell in the bingo grid to view its description here.</p>
+    </template>
+
+    <script src="bingo.js"></script>
+</body>
+</html>

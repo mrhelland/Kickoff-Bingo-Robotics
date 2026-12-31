@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Bingo Grid</title>
+    <link href="bingo.css" rel="stylesheet">
+</head>
+<body>
+ 
+    <div class="container">
+
+        <div class="bingo-section">
+            <div class="card-header">
+                <img id="seasonLogo" alt="" class="header-logo header-logo-left">
+                <div class="header-text">
+                    <div class="card-title" id="cardTitle">KICKOFF</div>
+                    <div class="card-subtitle" id="cardSubtitle"></div>
+                </div>
+                <img id="gameLogo" alt="" class="header-logo header-logo-right">
+            </div>   
+            <div class="bingo-header">
+                <div class="header-letter">B</div>
+                <div class="header-letter">I</div>
+                <div class="header-letter">N</div>
+                <div class="header-letter">G</div>
+                <div class="header-letter">O</div>
+            </div>
+            <div class="bingo-grid" id="bingoGrid"></div>
+        </div>
+
+        <div class="info-section">
+            <div class="description-panel" id="descriptionPanel">
+                <h3>Select a Cell</h3>
+                <p>Click on any cell in the bingo grid to view its description here.</p>
+            </div>
+            <div class="button-group">
+                <button class="reset-btn" id="resetBtn">New Card</button>
+                <button class="instructions-btn" id="instructionsBtn">Instructions</button>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <div class="sponsor-panel">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Instructions popup -->
+    <dialog id="instructionsDialog" class="instructions-dialog" aria-labelledby="instructionsTitle">
+        <h3 id="instructionsTitle">How to Play</h3>
+        <ol>
+            <li>Watch the kickoff stream and look for the events on your card.</li>
+            <li>Tap a square to select it and read its full description.</li>
+            <li>Tap the selected square again to mark it. Tap once more to unmark it.</li>
+            <li>The center square is free and already marked.</li>
+            <li>Mark five in a row (across, down or diagonally) and shout "BINGO!"</li>
+        </ol>
+        <p>Your card is saved on this device, so you can close the page and come back. <strong>New Card</strong> clears your marks and deals a new set of squares.</p>
+        <form method="dialog">
+            <button class="instructions-btn">Got it!</button>
+        </form>
+    </dialog>
+
+    <!-- Templates -->
+    <template id="cellTemplate">
+        <div class="bingo-cell" data-index="">
+            <span class="cell-text"></span>
+        </div>
+    </template>
+
+    <template id="descriptionTemplate">
+        <h3 class="description-title"></h3>
+        <p class="description-text"></p>
+    </template>
+
+    <template id="defaultDescriptionTemplate">
+        <h3>Select a Cell</h3>
+        <p>Click on any cell in the bingo grid to view its description here.</p>
+    </template>
+
+    <script src="bingo.js"></script>
+</body>
+</html>

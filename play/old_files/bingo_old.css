@@ -1,0 +1,289 @@
+:root {
+    --background-color: #000;
+    --primary-color: #C00;
+    --accent-color: rgb(26, 57, 182);
+    --cell-text-color: #333;
+    --cell-background-color: #ccc;
+    --border-width: 1px;
+    --gap: 4px;
+    --free-background-color: #C00;
+    --cell-padding: 4px;
+    --description-cell-padding: 16px;
+    --marked-background: radial-gradient(circle,rgba(0, 0, 255, 1) 0%, rgba(0, 0, 200, 1) 60%, rgba(0, 0, 150, 1) 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1.1em;
+    padding: var(--gap);
+    background: var(--background-color);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    flex: 1;
+    max-height: calc(100vh - 40px);
+}
+
+.bingo-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+}
+
+.bingo-header {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--gap);
+}
+
+.header-letter {
+    background: var(--primary-color);
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: var(--cell-padding);
+    text-align: center;
+    border-radius: 8px;
+    border: white solid var(--border-width);
+}
+
+/* .header-letter:nth-child(odd) {
+    background: var(--primary-color);
+}
+
+.header-letter:nth-child(even) {
+    background: var(--accent-color);
+} */
+
+
+.bingo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--gap);
+    width: 100%;
+}
+
+.bingo-cell {
+    background: var(--cell-background-color);
+    border: white solid var(--border-width);
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: var(--cell-padding);
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+    color: var(--cell-text-color);
+    aspect-ratio: 1 / 1;
+}
+
+.bingo-cell:hover {
+    border-color: white;
+}
+
+.bingo-cell.selected {
+    border-color: white;
+    background: #eee;
+}
+
+.bingo-cell.marked {
+    background: var(--marked-background);
+    color: white;
+}
+
+.bingo-cell.free {
+    background: radial-gradient(circle,rgba(0, 0, 255, 1) 0%, rgba(0, 0, 200, 1) 60%, rgba(0, 0, 150, 1) 100%);
+}
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    font-size: 1.1rem;
+}
+
+.description-panel {
+    background: var(--cell-background-color);
+    padding: var(--description-cell-padding);
+    border-radius: 8px;
+    border: white solid var(--border-width);
+    min-height: 120px;
+    flex: 0.25 0;
+}
+
+.description-panel h3 {
+    color: var(--accent-color);
+}
+
+.description-panel p {
+    color: var(--cell-text-color);
+    line-height: 1.5;
+}
+
+.button-group {
+    display: flex;
+    gap: var(--gap);
+}
+
+button {
+    flex: 1;
+    padding: var(--cell-padding);
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:hover {
+    transform: translateY(1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    opacity: 0.5;
+    filter: saturate(0.5);
+    cursor: not-allowed;
+}
+
+button:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.mark-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.unmark-btn {
+    background: #f44336;
+    color: white;
+}
+
+.reset-btn {
+    background: #ff9800;
+    color: white;
+}
+
+.reset-btn:hover {
+    background: #f57c00;
+}
+
+.instructions-btn {
+    background-color: green;
+    color: white;
+}
+
+.instructions-btn:hover {
+    background-color: rgb(0, 116, 0);
+}
+
+.game-header {
+    display: flex;
+    flex-direction: column;
+    background: var(--cell-background-color);
+    padding: var(--cell-padding);
+    border-radius: 8px;
+    border: white solid var(--border-width);
+}
+
+.year-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.year-container label {
+    color: var(--cell-text-color);
+    font-weight: bold;
+    font-size: 1em;
+}
+
+.year-container select {
+    flex: 1;
+    padding: 8px;
+    font-size: 1em;
+    border: 2px solid var(--accent-color);
+    border-radius: 5px;
+    background: white;
+    color: var(--cell-text-color);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.year-container select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.game-name-container {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.game-name {
+    display: flex;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.5em;
+    margin-top: 4px;
+}
+
+.game-name-label {
+    color: var(--cell-text-color);
+    font-weight: bold;
+    font-size: 1em;
+}
+
+@media screen and (min-width: 701px) and (max-width: 1025px) {
+    body {
+        font-size: 28px;
+    }
+}
+
+@media (min-width: 1030px) {
+    .container {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .bingo-section {
+        flex: 1;
+        max-width: 600px;
+    }
+
+    .info-section {
+        flex: 1;
+        max-width: 400px;
+    }
+
+    .bingo-grid {
+        max-width: none;
+        width: 100%;
+    }
+}
+

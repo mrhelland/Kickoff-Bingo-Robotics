@@ -1,0 +1,142 @@
+{
+  "game_name": "TBD 2028",
+  "game_year": "2028",
+  "bingo_items": [
+    {
+      "name": "Underwater theme",
+      "long_description": "Game has an ocean or underwater theme."
+    },
+    {
+      "name": "Color-coded game pieces",
+      "long_description": "Game pieces distinguished by color."
+    },
+    {
+      "name": "Timed bonus challenge",
+      "long_description": "Special timed challenge for bonus points."
+    },
+    {
+      "name": "Robot weight limit change",
+      "long_description": "New robot weight restrictions announced."
+    },
+    {
+      "name": "Precision placement required",
+      "long_description": "Game requires highly accurate placement."
+    },
+    {
+      "name": "Environmental message",
+      "long_description": "Game promotes environmental sustainability."
+    },
+    {
+      "name": "Mobility challenge",
+      "long_description": "Navigating obstacles is a key element."
+    },
+    {
+      "name": "Alliance selection changes",
+      "long_description": "New alliance selection procedures announced."
+    },
+    {
+      "name": "Real-world application",
+      "long_description": "Game simulates a real-world problem."
+    },
+    {
+      "name": "Dean K wears themed outfit",
+      "long_description": "Dean Kamen dresses according to game theme."
+    },
+    {
+      "name": "Interactive audience element",
+      "long_description": "Audience can participate in some way."
+    },
+    {
+      "name": "Mystery box reveal",
+      "long_description": "A surprise element revealed during kickoff."
+    },
+    {
+      "name": "Animation uses memes",
+      "long_description": "Game animation includes popular memes."
+    },
+    {
+      "name": "First-person robot POV",
+      "long_description": "Animation shows robot perspective."
+    },
+    {
+      "name": "Scoring matrix complex",
+      "long_description": "Complicated scoring system explained."
+    },
+    {
+      "name": "Gracious professionalism focus",
+      "long_description": "Extra emphasis on GP values."
+    },
+    {
+      "name": "Material restrictions",
+      "long_description": "Specific materials banned or required."
+    },
+    {
+      "name": "Power management crucial",
+      "long_description": "Battery/power strategy is important."
+    },
+    {
+      "name": "Simulated environment",
+      "long_description": "Game recreates a specific setting."
+    },
+    {
+      "name": "Historical reference",
+      "long_description": "Game ties to historical event."
+    },
+    {
+      "name": "Multiple autonomous paths",
+      "long_description": "Various auto strategies are viable."
+    },
+    {
+      "name": "Cube game pieces",
+      "long_description": "Game uses cube-shaped objects."
+    },
+    {
+      "name": "Ring/torus game pieces",
+      "long_description": "Rings or donuts are game elements."
+    },
+    {
+      "name": "Inflation mechanic",
+      "long_description": "Inflatable elements in the game."
+    },
+    {
+      "name": "Retro game callback",
+      "long_description": "References to previous FIRST games."
+    },
+    {
+      "name": "Double elimination mentioned",
+      "long_description": "Playoff format changes discussed."
+    },
+    {
+      "name": "Fuel cell sponsor",
+      "long_description": "Alternative energy sponsor featured."
+    },
+    {
+      "name": "Maker space promotion",
+      "long_description": "Maker spaces or fab labs promoted."
+    },
+    {
+      "name": "STEM career paths",
+      "long_description": "Career opportunities in STEM highlighted."
+    },
+    {
+      "name": "Scholarship announcements",
+      "long_description": "New scholarship opportunities revealed."
+    },
+    {
+      "name": "Hall of Fame induction",
+      "long_description": "Someone inducted into FIRST Hall of Fame."
+    },
+    {
+      "name": "Regional championship info",
+      "long_description": "Details about championship events."
+    },
+    {
+      "name": "Kit of parts preview",
+      "long_description": "Sneak peek at kit contents."
+    },
+    {
+      "name": "Control system update",
+      "long_description": "Changes to robot control system."
+    }
+  ]
+}

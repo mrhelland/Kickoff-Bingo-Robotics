@@ -1,0 +1,199 @@
+{
+  "game_name": "TBD",
+  "game_year": "2028",
+  "bingo_items": [
+    {
+      "name": "Fumble!",
+      "long_description": "Someone unintentionally drops a game piece or microphone."
+    },
+    {
+      "name": "Dozer appears in animation",
+      "long_description": "Dozer is included in this year's game animation."
+    },
+    {
+      "name": "FIRST opportunity for everyone",
+      "long_description": "It's emphasized that FIRST is an opportunity for everyone."
+    },
+    {
+      "name": "Illegal game animation robot",
+      "long_description": "An illegal robot is featured in the game animation."
+    },
+    {
+      "name": "Game has crowd interaction",
+      "long_description": "Game has built-in crowd interaction."
+    },
+    {
+      "name": "Keeping us in suspension",
+      "long_description": "Game has a climbing or hanging endgame task."
+    },
+    {
+      "name": "Game not connected to theme",
+      "long_description": "Game seemingly unrelated to biodiversity."
+    },
+    {
+      "name": "Game great for swerve drive",
+      "long_description": "Game rewards moving sideways or approaching targets at an angle."
+    },
+    {
+      "name": "An elongated ball is game piece",
+      "long_description": "Gamepieces include an elongated, non-spherical ball."
+    },
+    {
+      "name": "A round ball is game piece",
+      "long_description": "Game is played with spherical gamepieces."
+    },
+    {
+      "name": "Game piece called 'seed'",
+      "long_description": "A game piece is called a 'seed'."
+    },
+    {
+      "name": "Animation shows dozer abuse",
+      "long_description": "Game reveal video features dozer abuse."
+    },
+    {
+      "name": "Gamepiece orientation matters",
+      "long_description": "Game pieces can only be placed in specific directions or orientations."
+    },
+    {
+      "name": "Ad for Haas",
+      "long_description": "An advertisement for HAAS is shown."
+    },
+    {
+      "name": "Ad for Qualcomm",
+      "long_description": "An advertisement for Qualcomm is shown."
+    },
+    {
+      "name": "Hardest fun",
+      "long_description": "Someone says it's the 'hardest fun you can have'."
+    },
+    {
+      "name": "Terrain game",
+      "long_description": "Robots encounter bumps, ramps, or other obstacles while navigating the field."
+    },
+    {
+      "name": "Field is a forest",
+      "long_description": "The playing field is reminiscent of tree roots, jungle or forest."
+    },
+    {
+      "name": "Pick & place game",
+      "long_description": "Robots must pick up elements and place them in specific locations."
+    },
+    {
+      "name": "Endangered species",
+      "long_description": "One of the gamepieces or field elements represents an endangered species."
+    },
+    {
+      "name": "Robots building children",
+      "long_description": "Someone says that robots are building children."
+    },
+    {
+      "name": "Shooting game",
+      "long_description": "The game requires shooting pieces into a target."
+    },
+    {
+      "name": "Shoutouts to FLL & FTC",
+      "long_description": "A shoutout is given to both FLL and FTC."
+    },
+    {
+      "name": "Pun on 'BioCore'",
+      "long_description": "A terrible pun is made relating to flora, fauna or ecosystems."
+    },
+    {
+      "name": "GE Aerospace Ad",
+      "long_description": "An advertisement for GE Aerospace is shown."
+    },
+    {
+      "name": "FIRST employee Spotlight",
+      "long_description": "A FIRST employee is spotlighted or interviewed."
+    },
+    {
+      "name": "Team member interview",
+      "long_description": "A member of an FRC team is interviewed."
+    },
+    {
+      "name": "Technical difficulties",
+      "long_description": "Technical difficulties happen during the stream."
+    },
+    {
+      "name": "Water game teased",
+      "long_description": "Someone hints at a water game for this year."
+    },
+    {
+      "name": "will.i.am",
+      "long_description": "will.i.am makes an appearance during the kickoff stream."
+    },
+    {
+      "name": "@TheRock",
+      "long_description": "Dwayne Johnson or The Rock are mentioned during the kickoff stream."
+    },
+    {
+      "name": "Woodie Flowers tribute",
+      "long_description": "There is a tribute to Woodie Flowers during the stream."
+    },
+    {
+      "name": "Systemcore Spotlight",
+      "long_description": "A portion of the stream is dedicated to the new robot controller."
+    },
+    {
+      "name": "On Backorder",
+      "long_description": "Gamepieces or system components needed for the game are not currently available."      
+    }, 
+    {
+      "name": "Human Scoring",
+      "long_description": "The human player can score points in the game."      
+    }, 
+    {
+      "name": "Very Graciously Professional",
+      "long_description": "The phrase 'Gracious Professionalism' is spoken more than once."      
+    }, 
+    {
+      "name": "Dramatic Game Reveal Countdown",
+      "long_description": "A dramatic countdown precedes the game reveal."      
+    }, 
+    {
+      "name": "Gamepieces on the ground",
+      "long_description": "The field has scorable gamepieces on the ground at match start."      
+    }, 
+    {
+      "name": "Humans feeding robots",
+      "long_description": "Human players can load robots with scorable gamepieces."      
+    }, 
+    {
+      "name": "Gamepiece with multiple score values",
+      "long_description": "A single gamepiece can earn different scores depending on how you place it."      
+    }, 
+    {
+      "name": "Recycled game pieces",
+      "long_description": "The same game piece can be scored multiple times in a match."      
+    }, 
+    {
+      "name": "April has lots of tags",
+      "long_description": "There are at least 6 AprilTags on the field."      
+    }, 
+    {
+      "name": "Multiple robot preloads",
+      "long_description": "A single robot can start the match in possession of more than one gamepiece."      
+    }, 
+    {
+      "name": "Cross-country robots",
+      "long_description": "Robots need to travel from one end of the field to the other to complete a task."      
+    }, 
+    {
+      "name": "Alliance ranking points",
+      "long_description": "An alliance can earn a ranking point by cooperating with each other on a task."      
+    }, 
+    {
+      "name": "Protected scoring zone",
+      "long_description": "Opponents cannot make contact with a robot for at least one scoring task."      
+    },
+    {
+      "name": "Multiple score autonomous",
+      "long_description": "The game animation shows a robot scoring multiple times during autonomous."      
+    }, 
+    {
+      "name": "Doing the robot limbo",
+      "long_description": "Robots need to travel under a low field element to complete a scoring task."      
+    } 
+
+  ]
+}

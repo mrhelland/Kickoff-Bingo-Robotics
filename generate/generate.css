@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
+
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+    width: 11in;
+    margin: auto;
+}
+
+/* ============================================
+   CONTROL PANEL STYLES (Not printed)
+   ============================================ */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: #666;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group select,
+.form-group input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#generate-btn {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#generate-btn:hover {
+    background-color: #0052a3;
+}
+
+#generate-btn:active {
+    background-color: #004080;
+}
+
+.error {
+    color: #d32f2f;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+    display: none;
+}
+
+.error.show {
+    display: block;
+    background-color: #ffebee;
+}
+
+/* ============================================
+   BINGO CARD CONTAINER STYLES
+   ============================================ */
+#cards-container {
+    margin-top: 20px;
+}
+
+/* Page: Contains 2 cards side-by-side */
+.page {
+    page-break-after: always;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+    justify-content: space-between;
+    border: 1px dashed gray;
+}
+
+.page:last-child {
+    page-break-after: auto;
+}
+
+/* ============================================
+   BINGO CARD STYLES
+   Customize these to change card appearance
+   ============================================ */
+
+/* Main card container - set width for side-by-side layout */
+.bingo-card {
+    width: 48%;
+    border: 3px solid #000;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Card header section */
+.card-header {
+    background-color: #ddd;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.25) inset;
+}
+
+/* Header logos */
+.header-logo {
+    width: 96px;
+    object-fit: contain;
+}
+
+.header-logo-left {
+    margin-right: auto;
+}
+
+.header-logo-right {
+    margin-left: auto;
+}
+
+/* Center content wrapper */
+.header-text {
+    flex: 1;
+    text-align: center;
+}
+
+/* "BINGO" title - customize font, size, color */
+.card-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 3px;
+    /* Customize: change font-family, color, etc. */
+}
+
+/* Game name and year subtitle */
+.card-subtitle {
+    font-size: 18px;
+    color: #333;
+    /* Customize: change font-size, color, etc. */
+}
+
+/* ============================================
+   BINGO GRID STYLES
+   ============================================ */
+
+/* Grid container - maintains 5x5 layout */
+.bingo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    aspect-ratio: 1 / 1; /* Keeps grid perfectly square */
+    width: 100%;
+}
+
+/* Individual bingo cell - guaranteed square */
+.bingo-cell {
+    border: 1px solid #000;
+    padding: 4px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12pt;
+    line-height: 1.2;
+    background-color: white;
+    aspect-ratio: 1 / 1; /* Ensures each cell is perfectly square */
+    word-wrap: break-word;
+    overflow: hidden;
+    margin: 0;
+    /* Customize: change font-size, padding, border style, etc. */
+}
+
+/* Free space (center cell) styling */
+.bingo-cell.free {
+    background-color: white;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    padding: 1px;
+    overflow: hidden;
+    /* Customize: change background-color, font-size, etc. */
+}
+
+#play-qr-code {
+    width: 100%;
+    height: 100%;
+}
+
+/* ============================================
+   BINGO FOOTER STYLES
+   ============================================ */
+
+/* Footer container - matches header layout */
+.bingo-footer {
+    background-color: #ddd;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.25) inset;
+}
+
+/* Footer logos */
+.footer-logo {
+    max-height: 72px;
+    max-width: 72px;
+    object-fit: contain;
+}
+
+.footer-logo-left {
+    margin-right: auto;
+}
+
+.footer-logo-right {
+    margin-left: auto;
+}
+
+/* Center content wrapper */
+.footer-center {
+    flex: 1;
+    text-align: center;
+}
+
+/* Footer text styling */
+.footer-text {
+    font-size: 8pt;
+    color: #333;
+    margin-bottom: 2px;
+}
+    
+.footer-team-name {
+    font-family: "Blackadder ITC", "Pirata One", "Arial";
+    font-size: 20pt;
+    font-weight: bold;
+    font-style: italic;
+    color: black;
+    margin-bottom: 2px;
+}
+
+.footer-team-number {
+    font-size: 8pt;
+    color: #333;
+}
+
+/* ============================================
+   PRINT STYLES
+   Optimized for landscape printing
+   ============================================ */
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+        margin: 0;
+    }
+    
+    /* Hide control panel when printing */
+    .no-print {
+        display: none !important;
+    }
+    
+    /* Page layout for printing - 2 cards side-by-side 
+    .page {
+        page-break-after: always;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        height: 100vh;
+        margin: 0;
+        padding: 10px;
+        gap: 20px;
+    }*/
+
+    .page {
+        border: none;
+        padding: 0;
+    }
+    
+    .page:last-child {
+        page-break-after: auto;
+    }
+    
+    /* Card sizing for print 
+    .bingo-card {
+        width: 46%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }*/
+    
+    /* Header adjustments for print 
+    .card-header {
+        padding: 8px;
+        flex-shrink: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }*/
+
+    /*
+    .header-logo {
+        max-height: 96px;
+        max-width: 96px;
+    }
+    
+    .card-title {
+        font-size: 20px;
+        margin-bottom: 2px;
+    }
+    
+    .card-subtitle {
+        font-size: 12px;
+    }*/
+    
+    /* Grid maintains square aspect ratio 
+    .bingo-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        aspect-ratio: 1 / 1;
+        width: 100%;
+    }*/
+    
+    /* Cell sizing for print 
+    .bingo-cell {
+        padding: 3px;
+        font-size: 9px;
+        aspect-ratio: 1 / 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .bingo-cell.free {
+        font-size: 14px;
+    }
+
+    .bingo-footer {
+        padding: 8px;
+        flex-shrink: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-logo {
+        width: 72px;
+        height: 72px;
+    }
+    
+    .footer-text {
+        font-size: 10px;
+    }
+    
+    .footer-team-name {
+        font-size: 16px;
+    }
+
+    .footer-team-number {
+        font-size: 14px;
+    }*/
+
+    /* Print in landscape orientation */
+    @page {
+        size: landscape;
+        margin: 0.25in;
+    }
+
+}

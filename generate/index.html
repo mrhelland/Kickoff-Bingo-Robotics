@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIRST Robotics Bingo Card Generator</title>
+    <link rel="stylesheet" href="generate.css">
+</head>
+<body>
+    <div class="container no-print">
+        <h1>FIRST Robotics Competition</h1>
+        <h2>Bingo Card Generator</h2>
+        
+        <div class="controls">
+            <div class="form-group">
+                <label for="year-select">Select Year:</label>
+                <select id="year-select">
+                    <option value="2026">2026 - Rebuilt</option>
+                    <option value="2027">2027 - BIOCORE</option>
+                    <option value="2028">2028 - TBD</option>
+                    <option value="2029">2029 - TBD</option>
+                    <option value="2030">2030 - TBD</option>
+                    <!-- Add more years as needed -->
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="card-count">Number of Cards:</label>
+                <input type="number" id="card-count" min="1" max="100" value="10">
+            </div>
+            
+            <button id="generate-btn">Generate Bingo Cards</button>
+        </div>
+        
+        <div id="error-message" class="error"></div>
+    </div>
+    
+    <div id="cards-container"></div>
+    
+    <!-- Templates for easy customization -->
+    
+    <!-- Page Template: Contains 2 cards side-by-side -->
+    <template id="page-template">
+        <div class="page"></div>
+    </template>
+    
+    <!-- Bingo Card Template: Main card structure -->
+    <template id="bingo-card-template">
+        <div class="bingo-card">
+            <div class="card-header">
+                <img alt="" class="header-logo header-logo-left" data-season-logo>
+                <div class="header-text">
+                    <div class="card-title">KICKOFF BINGO</div>
+                    <div class="card-subtitle" data-game-info></div>
+                </div>
+                <img alt="" class="header-logo header-logo-right" data-game-logo>
+            </div>
+            <div class="bingo-grid"></div>
+            <div class="bingo-footer">
+                <img src="images/logo_inverted_256.png" alt="Left Logo" class="footer-logo footer-logo-left">
+                <div class="footer-center">
+                    <div class="footer-text">Brought to you by the</div>
+                    <div class="footer-team-name">Scalawags</div>
+                    <div class="footer-team-number">FRC Team 1359</div>
+                </div>
+                <img src="images/FIRST_Vertical_BW.png" alt="Right Logo" class="footer-logo footer-logo-right">
+            </div>
+        </div>
+    </template>
+    
+    <!-- Regular Cell Template: Standard bingo cell -->
+    <template id="bingo-cell-template">
+        <div class="bingo-cell" data-cell-text></div>
+    </template>
+    
+    <!-- Free Space Template: Center free space -->
+    <template id="free-cell-template">
+        <div class="bingo-cell free"><img id="play-qr-code" src="images/play-qr-code.png" alt="QR Code"></div>
+    </template>
+    
+    <script src="generate.js"></script>
+</body>
+</html>
