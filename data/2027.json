@@ -19,7 +19,7 @@
       "long_description": "An illegal robot is featured in the game animation."
     },
     {
-      "name": "Game has crowd interaction",
+      "name": "Crowd interacts with game",
       "long_description": "Game has built-in crowd interaction."
     },
     {
@@ -51,7 +51,7 @@
       "long_description": "Game reveal video features dozer abuse."
     },
     {
-      "name": "Gamepiece orientation matters",
+      "name": "Gamepiece direction matters",
       "long_description": "Game pieces can only be placed in specific directions or orientations."
     },
     {
@@ -103,7 +103,7 @@
       "long_description": "An advertisement for GE Aerospace is shown."
     },
     {
-      "name": "FIRST employee Spotlight",
+      "name": "FIRST employee spotlight",
       "long_description": "A FIRST employee is spotlighted or interviewed."
     },
     {
@@ -111,7 +111,7 @@
       "long_description": "A member of an FRC team is interviewed."
     },
     {
-      "name": "Technical difficulties",
+      "name": "Technical difficulty",
       "long_description": "Technical difficulties happen during the stream."
     },
     {
@@ -131,7 +131,7 @@
       "long_description": "There is a tribute to Woodie Flowers during the stream."
     },
     {
-      "name": "Systemcore Spotlight",
+      "name": "Systemcore spotlight",
       "long_description": "A portion of the stream is dedicated to the new robot controller."
     },
     {
@@ -159,7 +159,7 @@
       "long_description": "Human players can load robots with scorable gamepieces."      
     }, 
     {
-      "name": "Gamepiece with multiple score values",
+      "name": "Gamepiece with multiple scores",
       "long_description": "A single gamepiece can earn different scores depending on how you place it."      
     }, 
     {
@@ -187,7 +187,7 @@
       "long_description": "Opponents cannot make contact with a robot for at least one scoring task."      
     },
     {
-      "name": "Multiple score autonomous",
+      "name": "Multiple score auto",
       "long_description": "The game animation shows a robot scoring multiple times during autonomous."      
     }, 
     {
