@@ -100,7 +100,7 @@ body {
     text-align: center;
     padding: 2px var(--cell-padding);
     font-size: 0.9em;
-    font-size: clamp(10px, 3.2cqi, 24px);
+    font-size: clamp(10px, 3.35cqi, 25px);
     line-height: 1.1;
     overflow-wrap: anywhere;
     transition: all 0.2s;
