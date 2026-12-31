@@ -333,6 +333,14 @@ button:disabled:hover {
 }
 
 @media (min-width: 1025px) {
+    /* Board width: as large as fits below the header (about 160px)
+       and beside the info section */
+    :root {
+        --info-width: 300px;
+        --info-margin: 16px;
+        --board-width: min(800px, max(440px, calc(100vh - 160px)), calc(100vw - var(--info-width) - var(--info-margin) - 4 * var(--gap)));
+    }
+
     body {
         max-width: 100vw;
     }
@@ -345,18 +353,18 @@ button:disabled:hover {
         max-width: none;
     }
 
-    /* As large as fits on screen below the header (about 160px) */
     .bingo-section {
-        flex: 0 1 min(800px, max(440px, calc(100vh - 160px)));
+        flex: 0 1 var(--board-width);
     }
 
     .info-section {
-        flex: 0 0 300px;
+        flex: 0 0 var(--info-width);
+        margin-left: var(--info-margin);
     }
 
-    /* Fill the height of the board, with the buttons at the bottom */
+    /* Beside the cell grid, which is square, so its height is the board's width */
     .description-panel {
-        flex: 1;
+        flex: 0 0 var(--board-width);
     }
 
     .description-panel h3 {
@@ -367,8 +375,32 @@ button:disabled:hover {
         font-size: 1.25rem;
     }
 
+    /* Buttons go above the panel: New Card beside the header and
+       Instructions beside the BINGO row */
     .button-group {
+        order: -1;
+        flex: 1;
         flex-direction: column;
+    }
+
+    /* Same line height as the BINGO letters, with padding in place of their
+       border, so the Instructions button is as tall as that row.
+       0.05 is the letters' 5cqi. */
+    .header-letter {
+        line-height: 1.15;
+    }
+
+    .button-group button {
+        flex: none;
+        padding: calc(var(--cell-padding) + var(--border-width));
+        font-family: inherit;
+        font-size: 1.125rem;
+        line-height: calc(1.15 * clamp(1.125rem, calc(0.05 * var(--board-width)), 2rem));
+    }
+
+    /* Takes the height that's left, which is the header's */
+    .button-group .reset-btn {
+        flex: 1;
     }
 
 
