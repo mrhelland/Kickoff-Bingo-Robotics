@@ -2,12 +2,25 @@
 
 Bingo cards for watching the FIRST Robotics Competition kickoff stream, from the Scalawags, FRC Team 1359.
 
-The site has two pages:
+The site has three pages:
 
+- **`index.html`**: a start page with buttons for the other two.
 - **`play/`**: an interactive bingo card for phones and computers.
 - **`generate/`**: makes printable bingo cards, two per landscape page.
 
 It is plain HTML, CSS and JavaScript. There is nothing to install or build.
+
+## Web addresses
+
+The site is hosted in `/static/kickoffbingo/` on scalawags.org. The web server (nginx) redirects these short addresses to it:
+
+| Short address | Opens |
+|---|---|
+| `scalawags.org/kickoffbingo` | Start page |
+| `scalawags.org/kickoffbingo/play` | Play page |
+| `scalawags.org/kickoffbingo/generate` | Card generator |
+
+The QR code on the printed cards contains the play page's full address, `https://scalawags.org/static/kickoffbingo/play/`. Moving the site to another folder would break cards that are already printed.
 
 ## Setting up a new year
 
@@ -31,8 +44,9 @@ The 2028–2030 data files are placeholders: they contain the 2027 items with th
 
 ## Folders
 
-| Folder | Contents | Upload? |
+| Item | Contents | Upload? |
 |---|---|---|
+| `index.html`, `styles.css` | Start page and its own styles. It also uses `play/bingo.css`, so changes there affect both pages. The bingo squares are fixed text, not read from `data/`. | Yes |
 | `data/` | One JSON file of bingo items per year, used by both pages, and `settings.json` | Yes |
 | `images/` | Header logos for each year, used by both pages | Yes |
 | `play/` | Interactive card | Yes |
