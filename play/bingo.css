@@ -220,6 +220,7 @@ body {
 }
 
 .button-group button {
+    padding: 8px;
     font-size: 1em;
     font-size: clamp(1rem, 4.4cqi, 1.25rem);
 }
@@ -335,19 +336,39 @@ button:disabled:hover {
     body {
         max-width: 100vw;
     }
+    /* Center the board and info section as a pair */
     .container {
+        flex: none;
         flex-direction: row;
         align-items: stretch;
+        justify-content: center;
+        max-width: none;
     }
 
+    /* As large as fits on screen below the header (about 160px) */
     .bingo-section {
-        flex: 1;
-        max-width: 800px;
+        flex: 0 1 min(800px, max(440px, calc(100vh - 160px)));
     }
 
     .info-section {
+        flex: 0 0 300px;
+    }
+
+    /* Fill the height of the board, with the buttons at the bottom */
+    .description-panel {
         flex: 1;
-        max-width: 400px;
+    }
+
+    .description-panel h3 {
+        font-size: 1.5rem;
+    }
+
+    .description-panel p {
+        font-size: 1.25rem;
+    }
+
+    .button-group {
+        flex-direction: column;
     }
 
 
