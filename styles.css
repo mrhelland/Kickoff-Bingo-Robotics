@@ -42,7 +42,7 @@ body {
 /* Links */
 .play-link,
 .generate-link {
-    border: white solid var(--border-width);
+    border: var(--cell-border);
     border-radius: var(--border-radius);
     font-weight: bold;
     text-align: center;
@@ -51,7 +51,7 @@ body {
 
 .play-link:focus-visible,
 .generate-link:focus-visible {
-    outline: 4px solid #ff9800;
+    outline: 4px solid var(--action-color);
     outline-offset: 3px;
 }
 
@@ -81,10 +81,10 @@ body {
 
 .generate-link {
     padding: 10px;
-    background: #ff9800;
+    background: var(--action-color);
     color: black;
 }
 
 .generate-link:hover {
-    background: #f57c00;
+    background: var(--action-hover-color);
 }

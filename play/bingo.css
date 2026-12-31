@@ -9,13 +9,17 @@
     --cell-text-color: #333;
     --cell-background-color: #ccc;
     --border-width: 2px;
+    --cell-border: white solid var(--border-width);
+    --bingo-letter-scale: 5; /* BINGO letter size, as a % of the board width */
     --gap: 2px;
-    --free-background-color: #C00;
     --cell-padding: 1px;
     --description-cell-padding: 10px;
-    --description-cell-background-color: #eee;
+    --selected-background: #eee;
+    --description-cell-background-color: var(--selected-background);
     --marked-background: radial-gradient(circle,rgba(0, 0, 255, 1) 0%, rgba(0, 0, 200, 1) 60%, rgba(0, 0, 150, 1) 100%);
-    --page-width: calc(100vh + 240px);
+    --free-background: var(--marked-background);
+    --action-color: #ff9800;
+    --action-hover-color: #f57c00;
     --border-radius: clamp(3px, 2vw, 8px);
 }
 
@@ -46,7 +50,6 @@ body {
     flex-direction: column;
     gap: var(--gap);
     flex: 1;
-    max-width: var(--page-width);
 }
 
 /****************************************************
@@ -74,12 +77,18 @@ body {
     background: var(--primary-color);
     color: white;
     font-size: 1.5em;
-    font-size: clamp(1.125rem, 5cqi, 2rem);
     font-weight: bold;
     padding: var(--cell-padding);
     text-align: center;
     border-radius: var(--border-radius);
-    border: white solid var(--border-width);
+    border: var(--cell-border);
+}
+
+/* In @supports because a var() would defeat the plain fallback above */
+@supports (width: 1cqi) {
+    .header-letter {
+        font-size: clamp(1.125rem, calc(var(--bingo-letter-scale) * 1cqi), 2rem);
+    }
 }
 
 .bingo-grid {
@@ -91,7 +100,7 @@ body {
 
 .bingo-cell {
     background: var(--cell-background-color);
-    border: white solid var(--border-width);
+    border: var(--cell-border);
     border-radius: var(--border-radius);
     cursor: pointer;
     display: flex;
@@ -110,13 +119,8 @@ body {
     aspect-ratio: 1 / 1;
 }
 
-.bingo-cell:hover {
-    border-color: white;
-}
-
 .bingo-cell.selected {
-    border-color: white;
-    background: #eee;
+    background: var(--selected-background);
 }
 
 .bingo-cell.marked {
@@ -125,7 +129,7 @@ body {
 }
 
 .bingo-cell.free {
-    background: radial-gradient(circle,rgba(0, 0, 255, 1) 0%, rgba(0, 0, 200, 1) 60%, rgba(0, 0, 150, 1) 100%);
+    background: var(--free-background);
 }
 
 
@@ -197,7 +201,7 @@ body {
     background: var(--description-cell-background-color);
     padding: var(--description-cell-padding);
     border-radius: var(--border-radius);
-    border: white solid var(--border-width);
+    border: var(--cell-border);
     min-height: 130px;
 }
 
@@ -256,23 +260,13 @@ button:disabled:hover {
     box-shadow: none;
 }
 
-.mark-btn {
-    background: #4caf50;
-    color: white;
-}
-
-.unmark-btn {
-    background: #f44336;
-    color: white;
-}
-
 .reset-btn {
-    background: #ff9800;
+    background: var(--action-color);
     color: white;
 }
 
 .reset-btn:hover {
-    background: #f57c00;
+    background: var(--action-hover-color);
 }
 
 .instructions-btn {
@@ -296,7 +290,7 @@ button:disabled:hover {
     padding: 16px;
     background: var(--cell-background-color);
     color: var(--cell-text-color);
-    border: white solid var(--border-width);
+    border: var(--cell-border);
     border-radius: var(--border-radius);
     font-size: 1.3rem;
     line-height: 1.3;
@@ -336,8 +330,8 @@ button:disabled:hover {
     /* Board width: as large as fits below the header (about 160px)
        and beside the info section */
     :root {
-        --info-width: 300px;
-        --info-margin: 16px;
+        --info-width: 240px;
+        --info-margin: 12px;
         --board-width: min(800px, max(440px, calc(100vh - 160px)), calc(100vw - var(--info-width) - var(--info-margin) - 4 * var(--gap)));
     }
 
@@ -378,14 +372,14 @@ button:disabled:hover {
     /* Buttons go above the panel: New Card beside the header and
        Instructions beside the BINGO row */
     .button-group {
+        --bingo-letter-size: clamp(1.125rem, calc(var(--bingo-letter-scale) / 100 * var(--board-width)), 2rem);
         order: -1;
         flex: 1;
         flex-direction: column;
     }
 
     /* Same line height as the BINGO letters, with padding in place of their
-       border, so the Instructions button is as tall as that row.
-       0.05 is the letters' 5cqi. */
+       border, so the Instructions button is as tall as that row. */
     .header-letter {
         line-height: 1.15;
     }
@@ -394,19 +388,13 @@ button:disabled:hover {
         flex: none;
         padding: calc(var(--cell-padding) + var(--border-width));
         font-family: inherit;
-        font-size: 1.125rem;
-        line-height: calc(1.15 * clamp(1.125rem, calc(0.05 * var(--board-width)), 2rem));
+        font-size: max(1rem, calc(0.6 * var(--bingo-letter-size)));
+        line-height: calc(1.15 * var(--bingo-letter-size));
     }
 
     /* Takes the height that's left, which is the header's */
     .button-group .reset-btn {
         flex: 1;
-    }
-
-
-    .bingo-grid {
-        max-width: none;
-        width: 100%;
     }
 }
 
@@ -426,7 +414,6 @@ button:disabled:hover {
     justify-content: space-between;
     align-items: center;
     border-radius: var(--border-radius);
-    max-width: var(--page-width);
 }
 
 /* Header logos */
