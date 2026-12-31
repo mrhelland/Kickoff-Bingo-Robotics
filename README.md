@@ -19,7 +19,7 @@ Using 2027 as the example:
    - `2027_game.png`: game logo, shown on the right
 
    If a logo is missing, the header is shown without it.
-3. **Switch the play page to the new year.** Set `active_year` to `"2027"` in `play/settings.json`.
+3. **Switch the play page to the new year.** Set `active_year` to `"2027"` in `data/settings.json`.
 4. **Check the year list on the generator.** The dropdown in `generate/index.html` needs an option for the year, with the right game name:
    ```html
    <option value="2027">2027 - BIOCORE</option>
@@ -33,9 +33,9 @@ The 2028–2030 data files are placeholders: they contain the 2027 items with th
 
 | Folder | Contents | Upload? |
 |---|---|---|
-| `data/` | One JSON file of bingo items per year, used by both pages | Yes |
+| `data/` | One JSON file of bingo items per year, used by both pages, and `settings.json` | Yes |
 | `images/` | Header logos for each year, used by both pages | Yes |
-| `play/` | Interactive card and its `settings.json` | Yes |
+| `play/` | Interactive card | Yes |
 | `generate/` | Printable card generator, plus its footer logos and QR code | Yes |
 | `design/` | Editable Affinity Designer logo files | No |
 | `old_files/`, `play/old_files/` | Earlier versions, kept for reference | No |
@@ -44,7 +44,7 @@ Keep `data`, `images`, `play` and `generate` side by side on the web server. Bot
 
 ## Play page settings
 
-`play/settings.json` controls the play page only. The generator uses its own year dropdown.
+`data/settings.json` controls the play page. The generator uses only `active_year`, as the year selected when the page opens.
 
 | Setting | What it does |
 |---|---|
@@ -57,7 +57,7 @@ The text in the Instructions popup is in `play/index.html`, under "Instructions 
 
 ## Bingo data
 
-Each file in `data/` is named for its year and looks like this:
+Each bingo data file in `data/` is named for its year and looks like this:
 
 ```json
 {
@@ -115,9 +115,9 @@ Then open:
 
 | Problem | Likely cause |
 |---|---|
-| "Could not load the bingo card" | The page was opened as a file, the year's JSON file is missing or has a typo, or `data/` wasn't uploaded next to `play/` |
+| "Technical Difficulties!" over the board | The page was opened as a file, the year's JSON file is missing or has a typo, or `data/` wasn't uploaded next to `play/` |
 | Header logos are missing | The files in `images/` are missing or named differently, for example `2027_Game.png` instead of `2027_game.png` |
-| Wrong year on the play page | `active_year` in `play/settings.json` |
+| Wrong year on the play page | `active_year` in `data/settings.json` |
 
 ## License
 

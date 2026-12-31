@@ -19,6 +19,31 @@ const GRID_SIZE = 25; // 5x5 grid
 // Event Listeners
 generateBtn.addEventListener('click', generateCards);
 
+// Preselect the active year when the page loads
+selectActiveYear();
+
+// Set the dropdown to active_year from settings.json.
+// If that fails, the first year in the list stays selected.
+async function selectActiveYear() {
+    try {
+        const response = await fetch('../data/settings.json', { cache: 'no-cache' });
+        if (!response.ok) {
+            throw new Error('Could not load data/settings.json');
+        }
+        
+        const settings = await response.json();
+        const year = String(settings.active_year);
+        
+        if ([...yearSelect.options].some(option => option.value === year)) {
+            yearSelect.value = year;
+        } else {
+            console.warn(`No dropdown option for active year ${year}`);
+        }
+    } catch (error) {
+        console.warn('Could not preselect the active year:', error);
+    }
+}
+
 // Main function to generate cards
 async function generateCards() {
     try {

@@ -33,10 +33,10 @@ function setHeaderImage(img, src, alt) {
     img.src = src;
 }
 
-// Load settings.json, then the active year's data and header
+// Load data/settings.json, then the active year's data and header
 async function loadBingoData() {
     try {
-        settings = await fetchJson('settings.json');
+        settings = await fetchJson('../data/settings.json');
         const year = settings.active_year;
         const data = await fetchJson(`../data/${year}.json`);
 
@@ -54,9 +54,22 @@ async function loadBingoData() {
         return true;
     } catch (error) {
         console.error('Error loading bingo data:', error);
-        alert(`Could not load the bingo card. ${error.message}`);
+        showLoadError(error);
         return false;
     }
+}
+
+// Show the error message in front of a blank board
+function showLoadError(error) {
+    grid.innerHTML = '';
+    for (let i = 0; i < 25; i++) {
+        grid.appendChild(cellTemplate.content.cloneNode(true));
+    }
+    document.getElementById('errorDetail').textContent = error.message;
+    document.getElementById('errorMessage').hidden = false;
+
+    // Without data, New Card would only erase the player's saved card
+    resetBtn.disabled = true;
 }
 
 function shuffleArray(arr) {
@@ -203,6 +216,7 @@ function selectCell(i) {
 
 // Event listeners
 resetBtn.addEventListener('click', resetGrid);
+document.getElementById('retryBtn').addEventListener('click', () => location.reload());
 instructionsBtn.addEventListener('click', () => instructionsDialog.showModal());
 
 // Close the instructions when the backdrop is clicked

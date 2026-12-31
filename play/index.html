@@ -26,7 +26,16 @@
                 <div class="header-letter">G</div>
                 <div class="header-letter">O</div>
             </div>
-            <div class="bingo-grid" id="bingoGrid"></div>
+            <div class="board">
+                <div class="bingo-grid" id="bingoGrid"></div>
+                <!-- Shown over the board when the JSON can't be loaded -->
+                <div class="error-message" id="errorMessage" role="alert" hidden>
+                    <h3>Technical Difficulties!</h3>
+                    <p>Our robot fumbled your bingo card somewhere mid-field. If "Technical difficulties" was on it, go ahead and mark that one.</p>
+                    <button class="reset-btn" id="retryBtn">Send the Robot Back</button>
+                    <p class="error-detail" id="errorDetail"></p>
+                </div>
+            </div>
         </div>
 
         <div class="info-section">
