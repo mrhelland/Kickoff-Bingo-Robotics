@@ -11,8 +11,8 @@
       "long_description": "Dozer is included in this year's game animation."
     },
     {
-      "name": "FIRST opportunity for everyone",
-      "long_description": "It's emphasized that FIRST is an opportunity for everyone."
+      "name": "Opportunity for everyone",
+      "long_description": "It's emphasized that FIRST robotics is an opportunity for everyone."
     },
     {
       "name": "Illegal game animation robot",
@@ -35,12 +35,12 @@
       "long_description": "Game rewards moving sideways or approaching targets at an angle."
     },
     {
-      "name": "An elongated ball is game piece",
-      "long_description": "Gamepieces include an elongated, non-spherical ball."
+      "name": "Elongated ball game piece",
+      "long_description": "Game pieces include an elongated, non-spherical ball."
     },
     {
-      "name": "A round ball is game piece",
-      "long_description": "Game is played with spherical gamepieces."
+      "name": "Round ball game piece",
+      "long_description": "Game is played with spherical game pieces."
     },
     {
       "name": "Game piece called 'seed'",
@@ -51,12 +51,12 @@
       "long_description": "Game reveal video features dozer abuse."
     },
     {
-      "name": "Gamepiece direction matters",
+      "name": "Game piece direction matters",
       "long_description": "Game pieces can only be placed in specific directions or orientations."
     },
     {
       "name": "Ad for Haas",
-      "long_description": "An advertisement for HAAS is shown."
+      "long_description": "An advertisement for Haas is shown."
     },
     {
       "name": "Ad for Qualcomm",
@@ -79,8 +79,8 @@
       "long_description": "Robots must pick up elements and place them in specific locations."
     },
     {
-      "name": "Endangered species",
-      "long_description": "One of the gamepieces or field elements represents an endangered species."
+      "name": "Endan\u00adgered species",
+      "long_description": "One of the game pieces or field elements represents an endangered species."
     },
     {
       "name": "Robots building children",
@@ -124,26 +124,26 @@
     },
     {
       "name": "@TheRock",
-      "long_description": "Dwayne Johnson or The Rock are mentioned during the kickoff stream."
+      "long_description": "Dwayne Johnson or The Rock is mentioned during the kickoff stream."
     },
     {
       "name": "Woodie Flowers tribute",
       "long_description": "There is a tribute to Woodie Flowers during the stream."
     },
     {
-      "name": "Systemcore spotlight",
+      "name": "System\u00adcore spotlight",
       "long_description": "A portion of the stream is dedicated to the new robot controller."
     },
     {
       "name": "On Backorder",
-      "long_description": "Gamepieces or system components needed for the game are not currently available."      
+      "long_description": "Game pieces or system components needed for the game are not currently available."      
     }, 
     {
       "name": "Human Scoring",
       "long_description": "The human player can score points in the game."      
     }, 
     {
-      "name": "Very Graciously Professional",
+      "name": "Very Graciously Profes\u00adsional",
       "long_description": "The phrase 'Gracious Professionalism' is spoken more than once."      
     }, 
     {
@@ -151,16 +151,16 @@
       "long_description": "A dramatic countdown precedes the game reveal."      
     }, 
     {
-      "name": "Gamepieces on the ground",
-      "long_description": "The field has scorable gamepieces on the ground at match start."      
+      "name": "Game pieces on the ground",
+      "long_description": "The field has scorable game pieces on the ground at match start."      
     }, 
     {
       "name": "Humans feeding robots",
-      "long_description": "Human players can load robots with scorable gamepieces."      
+      "long_description": "Human players can load robots with scorable game pieces."      
     }, 
     {
-      "name": "Gamepiece with multiple scores",
-      "long_description": "A single gamepiece can earn different scores depending on how you place it."      
+      "name": "Game piece with multiple scores",
+      "long_description": "A single game piece can earn different scores depending on how you place it."      
     }, 
     {
       "name": "Recycled game pieces",
@@ -172,7 +172,7 @@
     }, 
     {
       "name": "Multiple robot preloads",
-      "long_description": "A single robot can start the match in possession of more than one gamepiece."      
+      "long_description": "A single robot can start the match in possession of more than one game piece."      
     }, 
     {
       "name": "Cross-country robots",

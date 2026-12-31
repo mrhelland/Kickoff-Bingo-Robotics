@@ -8,11 +8,12 @@
     --accent-color: rgb(26, 57, 182);
     --cell-text-color: #333;
     --cell-background-color: #ccc;
-    --border-width: 1px;
-    --gap: 4px;
+    --border-width: 2px;
+    --gap: 2px;
     --free-background-color: #C00;
-    --cell-padding: 4px;
+    --cell-padding: 1px;
     --description-cell-padding: 10px;
+    --description-cell-background-color: #eee;
     --marked-background: radial-gradient(circle,rgba(0, 0, 255, 1) 0%, rgba(0, 0, 200, 1) 60%, rgba(0, 0, 150, 1) 100%);
     --page-width: calc(100vh + 240px);
     --border-radius: clamp(3px, 2vw, 8px);
@@ -97,7 +98,7 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 2px 0;
+    padding: 2px var(--cell-padding);
     font-size: 0.9em;
     font-size: clamp(10px, 3.2cqi, 24px);
     line-height: 1.1;
@@ -193,7 +194,7 @@ body {
 }
 
 .description-panel {
-    background: var(--cell-background-color);
+    background: var(--description-cell-background-color);
     padding: var(--description-cell-padding);
     border-radius: var(--border-radius);
     border: white solid var(--border-width);
