@@ -33,7 +33,7 @@ body {
     font-size: clamp(12px, 3.8vw, 18px);
     padding: var(--gap);
     background: var(--background-color);
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     max-width: 440px;
@@ -45,16 +45,19 @@ body {
     flex-direction: column;
     gap: var(--gap);
     flex: 1;
-    height: 100%;
     max-width: var(--page-width);
-    overflow: hidden;
 }
 
 /****************************************************
 / BINGO SECTION
+/
+/ Text is sized in cqi (1cqi = 1% of the section's width) so it
+/ stays in proportion to the card on every screen. The plain
+/ font-size before each cqi one is a fallback for older browsers.
 /***************************************************/
 
 .bingo-section {
+    container-type: inline-size;
     display: flex;
     flex-direction: column;
     gap: var(--gap);
@@ -70,6 +73,7 @@ body {
     background: var(--primary-color);
     color: white;
     font-size: 1.5em;
+    font-size: clamp(1.125rem, 5cqi, 2rem);
     font-weight: bold;
     padding: var(--cell-padding);
     text-align: center;
@@ -93,8 +97,12 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: var(--cell-padding);
+    padding: 2px;
     font-size: 0.9em;
+    font-size: clamp(11px, 3.2cqi, 24px);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+    hyphens: auto;
     transition: all 0.2s;
     position: relative;
     overflow: hidden;
@@ -126,6 +134,7 @@ body {
 /***************************************************/
 
 .info-section {
+    container-type: inline-size;
     display: flex;
     flex-direction: column;
     gap: var(--gap);
@@ -143,23 +152,30 @@ body {
     padding: var(--description-cell-padding);
     border-radius: var(--border-radius);
     border: white solid var(--border-width);
-    height: 130px;
+    min-height: 130px;
 }
 
 .description-panel h3 {
     color: var(--accent-color);
     font-size: 1.1rem;
+    font-size: clamp(1.1rem, 4.8cqi, 1.5rem);
 }
 
 .description-panel p {
     color: var(--cell-text-color);
     line-height: 1.25;
     font-size: 1.0rem;
+    font-size: clamp(1rem, 4.4cqi, 1.25rem);
 }
 
 .button-group {
     display: flex;
     gap: var(--gap);
+}
+
+.button-group button {
+    font-size: 1em;
+    font-size: clamp(1rem, 4.4cqi, 1.25rem);
 }
 
 button {
@@ -263,15 +279,9 @@ button:disabled:hover {
     padding: 8px;
 }
 
-@media screen and (min-width: 500px) and (max-width: 600px) {
-    .info-section {
-        height: 120px;
-    }
-}
-
 @media screen and (min-width: 601px) and (max-width: 1024px) {
     body {
-        max-width: calc(100vh - 300px);
+        max-width: max(440px, calc(100vh - 325px));
     }
 }
 
@@ -344,6 +354,7 @@ button:disabled:hover {
 /* "BINGO" title - customize font, size, color */
 .card-title {
     font-size: 1.5rem;
+    font-size: clamp(1.25rem, 5.5cqi, 2.25rem);
     font-weight: bold;
     margin-bottom: 3px;
     /* Customize: change font-family, color, etc. */
@@ -352,6 +363,7 @@ button:disabled:hover {
 /* Game name and year subtitle */
 .card-subtitle {
     font-size: 1.25rem;
+    font-size: clamp(1rem, 4.5cqi, 1.75rem);
     color: #ccc;
     /* Customize: change font-size, color, etc. */
 }
