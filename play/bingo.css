@@ -97,12 +97,11 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 2px;
+    padding: 2px 0;
     font-size: 0.9em;
-    font-size: clamp(11px, 3.2cqi, 24px);
+    font-size: clamp(10px, 3.2cqi, 24px);
     line-height: 1.1;
     overflow-wrap: anywhere;
-    hyphens: auto;
     transition: all 0.2s;
     position: relative;
     overflow: hidden;
